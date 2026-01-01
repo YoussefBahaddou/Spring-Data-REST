@@ -8,11 +8,11 @@
         <version>3.5.7</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>ma.rest</groupId>
-    <artifactId>TP11_Spring_Data_REST</artifactId>
+    <groupId>com.youssef</groupId>
+    <artifactId>bank-account-service</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>TP11_Spring_Data_REST</name>
-    <description>TP11_Spring_Data_REST</description>
+    <name>Bank Account Service</name>
+    <description>bank-account-service</description>
     <url/>
     <licenses>
         <license/>

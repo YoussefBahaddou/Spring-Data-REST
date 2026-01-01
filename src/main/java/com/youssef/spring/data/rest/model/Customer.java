@@ -1,4 +1,4 @@
-package ma.rest.tp11_spring_data_rest.entities;
+package com.youssef.spring.data.rest.model;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -11,14 +11,15 @@ import java.util.List;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class Client {
+public class Customer {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-    private String nom;
-    private String email;
+    private String name;
+    private String emailAddress;
 
-    @OneToMany(mappedBy = "client", fetch = FetchType.EAGER)
+    @OneToMany(mappedBy = "Customer", fetch = FetchType.EAGER)
     @ToString.Exclude
-    private List<Compte> comptes;
+    private List<BankAccount> BankAccounts;
 }
+

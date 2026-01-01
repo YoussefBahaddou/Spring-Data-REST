@@ -1,11 +1,11 @@
-package ma.rest.tp11_spring_data_rest.entities;
+package com.youssef.spring.data.rest.model;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 import lombok.ToString;
-import ma.rest.tp11_spring_data_rest.TypeCompte;
+import com.youssef.spring.data.rest.model.enums.AccountType;
 import org.springframework.data.rest.core.config.Projection;
 
 import java.util.Date;
@@ -14,20 +14,20 @@ import java.util.Date;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class Compte {
+public class BankAccount {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-    private double solde;
+    private double balance;
 
     @Temporal(TemporalType.DATE)
-    private Date dateCreation;
+    private Date creationDate;
 
     @Enumerated(EnumType.STRING)
-    private TypeCompte type;
+    private AccountType type;
 
     @ManyToOne
-    @JoinColumn(name = "client_id")
+    @JoinColumn(name = "Customer_id")
     @ToString.Exclude
-    private Client client;
+    private Customer Customer;
 }
